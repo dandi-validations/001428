@@ -1,0 +1,36 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:27:45,425 [    INFO] Validating 6 files
+2026-12-13 04:27:55,184 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:27:55,756 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:27:55,807 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:27:55,814 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:27:56,029 [    INFO] [1/6] sub-Aged-mice/sub-Aged-mice_ses-before_ecephys.nwb: 1 issue
+2026-12-13 04:27:56,092 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:27:56,307 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:27:56,360 [    INFO] [2/6] sub-aged-mice/sub-aged-mice_ses-after_ecephys.nwb: 1 issue
+2026-12-13 04:27:56,393 [    INFO] [3/6] sub-aged-mouse3/sub-aged-mouse3_ses-before_ecephys.nwb: 1 issue
+2026-12-13 04:27:56,512 [    INFO] [4/6] sub-aged-mouse/sub-aged-mouse_ses-after_ecephys.nwb: 1 issue
+2026-12-13 04:27:56,540 [    INFO] [5/6] sub-aged-mouse2/sub-aged-mouse2_ses-before_ecephys.nwb: 1 issue
+2026-12-13 04:27:56,808 [    INFO] [6/6] sub-aged-mouse2/sub-aged-mouse2_ses-after_ecephys.nwb: 1 issue
+2026-12-13 04:27:57,627 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 12
+By severity:
+  WARNING: 6
+  INFO: 6
+By validator:
+  dandi: 6
+  nwbinspector: 6
+By standard:
+  DANDI-LAYOUT: 6
+  N/A: 6
+2026-12-13 04:27:57,628 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.27.42Z-4079.log
+2026-12-13 04:27:58,523 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.27.58Z-6852.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
