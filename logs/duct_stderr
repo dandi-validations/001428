@@ -1,0 +1,36 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-28 17:07:24,365 [    INFO] Validating 6 files
+2026-12-28 17:07:32,335 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:07:32,678 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:07:32,706 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:07:32,827 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:07:33,242 [    INFO] [1/6] sub-aged-mouse2/sub-aged-mouse2_ses-before_ecephys.nwb: 1 issue
+2026-12-28 17:07:33,543 [    INFO] [2/6] sub-aged-mouse3/sub-aged-mouse3_ses-before_ecephys.nwb: 1 issue
+2026-12-28 17:07:33,639 [    INFO] [3/6] sub-aged-mouse2/sub-aged-mouse2_ses-after_ecephys.nwb: 1 issue
+2026-12-28 17:07:33,689 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:07:33,691 [    INFO] [4/6] sub-aged-mice/sub-aged-mice_ses-after_ecephys.nwb: 1 issue
+2026-12-28 17:07:33,731 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:07:34,513 [    INFO] [5/6] sub-aged-mouse/sub-aged-mouse_ses-after_ecephys.nwb: 1 issue
+2026-12-28 17:07:34,621 [    INFO] [6/6] sub-Aged-mice/sub-Aged-mice_ses-before_ecephys.nwb: 1 issue
+2026-12-28 17:07:35,357 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 12
+By severity:
+  WARNING: 6
+  INFO: 6
+By validator:
+  dandi: 6
+  nwbinspector: 6
+By standard:
+  DANDI-LAYOUT: 6
+  N/A: 6
+2026-12-28 17:07:35,357 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.28-17.07.22Z-4022.log
+2026-12-28 17:07:35,956 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.28-17.07.35Z-6790.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
